@@ -1,0 +1,44 @@
+{
+ "repo": "84000-norway-apis-for-agents-by-agentpopulation",
+ "title": "Norway API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 84897,
+ "unique_urls": 84897,
+ "services": 190,
+ "formats": {
+  "json": 84419,
+  "xml": 107,
+  "gbfs": 28,
+  "csv": 343
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 37492,
+  "Government & Open Data": 29369,
+  "Statistics & Economy": 17678,
+  "Maritime": 159,
+  "Transport & Mobility": 68,
+  "Science": 58,
+  "Weather & Climate": 40,
+  "Hydrology & Oceans": 18,
+  "Environment": 13,
+  "Aviation": 2
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `NO` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Norway_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 84897
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
